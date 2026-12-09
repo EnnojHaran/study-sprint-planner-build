@@ -1,0 +1,6 @@
+{
+  "name": "SprintSyllabus — Study Sprint Planner",
+  "description": "Turn university syllabi into deterministic, deadline-aware study sprints with Gemini extraction, effort confirmation, overload tracking, and completed-block rebalancing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
